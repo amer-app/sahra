@@ -857,6 +857,72 @@ body.tabs .app{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
 .mrx button.on{background:rgba(255,255,255,.18)}
 .mmb{min-height:46px;border:0;background:none;color:var(--ivory);font-size:16px;text-align:start;padding:0 12px;border-radius:12px;font-family:inherit}
 .mmb:active{background:rgba(255,255,255,.1)}
+
+/* ===== استوديو الأقسام ===== */
+.addb{background:var(--ivory)!important;color:var(--wine)!important}
+.addb svg{width:22px;height:22px}
+#secOrd.on{background:var(--rose);color:#3a0a1d}
+.fchips{display:flex;gap:8px;overflow-x:auto;margin:0 calc(var(--pad)*-1);padding:0 var(--pad);scrollbar-width:none}
+.fchips::-webkit-scrollbar{display:none}
+.fc{flex:none;height:36px;padding:0 14px;border-radius:99px;border:0;background:rgba(255,255,255,.1);color:var(--ivory);font:600 14px inherit;font-family:inherit;display:flex;align-items:center;gap:6px}
+.fc i{font-style:normal;opacity:.6;font-size:12.5px}
+.fc.on{background:var(--ivory);color:var(--wine)}
+.sgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:620px){.sgrid{grid-template-columns:repeat(3,1fr)}}
+.scard{position:relative;min-height:128px;border:0;border-radius:var(--r2);padding:14px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:2px;color:#fff;text-align:start;font-family:inherit;overflow:hidden;cursor:pointer;transition:transform .15s}
+.scard:active{transform:scale(.97)}
+.scard .e{position:absolute;top:10px;inset-inline-end:12px;font-size:34px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.3))}
+.scard b{font-size:17px;line-height:1.3;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.scard small{font-size:13px;opacity:.85}
+.scard .tg{position:absolute;top:12px;inset-inline-start:12px;font-style:normal;font-size:11px;font-weight:700;background:rgba(0,0,0,.28);padding:3px 9px;border-radius:99px}
+.scard .mine{position:absolute;bottom:12px;inset-inline-end:12px;font-size:13px;text-decoration:none;opacity:.7}
+.scard.hid{opacity:.5;filter:saturate(.4)}
+.scard.add{background:none;border:2px dashed rgba(255,255,255,.25);align-items:center;justify-content:center;color:var(--l2)}
+.scard.add .e{position:static;font-size:30px;filter:none}
+.scard .mv{display:none;position:absolute;bottom:8px;inset-inline-start:8px;gap:6px}
+.sgrid.ord .mv{display:flex}
+.sgrid.ord .scard{animation:wob .5s ease-in-out infinite alternate}
+@keyframes wob{to{transform:rotate(.6deg)}}
+.scard .mv button{width:34px;height:34px;border-radius:50%;border:0;background:rgba(0,0,0,.4);color:#fff;font-size:13px;padding:0}
+.sc0{background:linear-gradient(150deg,#9b1b3d,#4d0b1f)}
+.sc1{background:linear-gradient(150deg,#c4506c,#7a2441)}
+.sc2{background:linear-gradient(150deg,#6b2a7a,#35123f)}
+.sc3{background:linear-gradient(150deg,#14757a,#0a3a40)}
+.sc4{background:linear-gradient(150deg,#b07a14,#5c3d06)}
+.sc5{background:linear-gradient(150deg,#2b4c9b,#142550)}
+.sc6{background:linear-gradient(150deg,#2f7d45,#143d22)}
+.sc7{background:linear-gradient(150deg,#4a4a55,#1c1c22)}
+#secEdit.on{gap:10px}
+.seemo{width:46px;height:46px;flex:none;border-radius:14px;border:0;background:rgba(255,255,255,.1);font-size:24px;text-align:center;color:inherit;padding:0}
+.sename{flex:1;min-width:0;height:46px;border:0;background:none;color:var(--ivory);font:800 20px inherit;font-family:inherit;outline:0}
+.sename::placeholder{color:var(--l3);font-weight:600}
+.seinfo{display:flex;flex-direction:column;gap:10px;padding:2px 2px 6px}
+.seline{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--l2)}
+.seline .tg{background:rgba(240,166,180,.2);color:var(--rose);padding:3px 10px;border-radius:99px;font-weight:700;font-size:12px}
+.seline #seCnt{flex:1}
+.vis{border:0;border-radius:99px;padding:0 12px;height:32px;background:rgba(47,209,111,.2);color:#8ff0b6;font:600 13px inherit;font-family:inherit}
+.vis.off{background:rgba(255,255,255,.1);color:var(--l2)}
+.cols{display:flex;gap:10px}
+.cdot{width:30px;height:30px;border-radius:50%;border:2px solid transparent;padding:0;flex:none}
+.cdot.on{border-color:#fff;box-shadow:0 0 0 2px rgba(0,0,0,.35)}
+.sqlist{display:flex;flex-direction:column;gap:8px;padding-bottom:84px}
+.sqr{display:flex;align-items:flex-start;gap:8px;padding:8px 8px 8px 6px;border-radius:var(--r1);background:rgba(255,255,255,.07)}
+.sqr .n{width:26px;flex:none;text-align:center;font-size:12.5px;color:var(--l3);padding-top:9px}
+.sqt{flex:1;min-width:0;background:none;border:0;color:var(--ivory);font:500 16px/1.55 inherit;font-family:inherit;resize:none;outline:0;padding:4px 4px;overflow:hidden;border-radius:8px}
+.sqt:focus{background:rgba(0,0,0,.25)}
+.sqr .x{width:34px;height:34px;flex:none;border-radius:50%;border:0;background:none;color:var(--l3);font-size:15px;padding:0}
+.sqr .x:active{background:rgba(255,255,255,.1)}
+.seadd{position:fixed;left:0;right:0;bottom:0;max-width:560px;margin:0 auto;padding:10px var(--pad) calc(12px + env(safe-area-inset-bottom));display:none;gap:8px;background:rgba(30,3,14,.92);backdrop-filter:blur(18px);border-top:1px solid rgba(255,255,255,.08);z-index:20}
+#secEdit.on .seadd{display:flex}
+.seadd input{flex:1;min-width:0;height:var(--btn);border-radius:26px;border:0;background:rgba(0,0,0,.35);color:var(--ivory);font-size:16px;padding:0 18px;outline:0}
+.seadd input:focus{box-shadow:0 0 0 2px var(--rose)}
+.seadd .btn{width:var(--btn);flex:none;padding:0;border-radius:50%;font-size:22px;background:var(--ivory);color:var(--wine)}
+.ntype,.mrow2{display:flex;align-items:center;gap:14px;width:100%;min-height:62px;padding:8px 14px;border:0;border-radius:var(--r2);background:rgba(255,255,255,.08);color:var(--ivory);text-align:start;font-family:inherit;font-size:16px;margin-bottom:8px}
+.ntype i,.mrow2 i{width:44px;height:44px;border-radius:13px;background:rgba(255,255,255,.1);display:grid;place-items:center;font-style:normal;font-size:22px;flex:none}
+.ntype span{font-size:13.5px;color:var(--l2);line-height:1.5}.ntype b{display:block;font-size:16.5px;color:var(--ivory)}
+.mrow2{min-height:54px}.mrow2 i{width:36px;height:36px;font-size:18px}
+.mrow2.danger{color:#ff8a9b}
+.sgrid.ord .scard{padding-bottom:50px;min-height:150px}.sgrid.ord .scard .mv{bottom:10px}
 </style>
 </head>
 <body>
@@ -1051,20 +1117,21 @@ body.tabs .app{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
   <!-- الأقسام -->
   <section class="screen" id="sections">
     <div class="nav"><button class="navbtn" id="bBack" style="display:none">رجوع</button><span></span></div>
-    <header class="large"><div><h1>أقسامي</h1><p>أضف أسئلتك وانتقي منها</p></div></header>
-    <div class="group list" id="secList"></div>
-    <h3 class="sech">قسم جديد</h3>
-    <div class="seg" id="typeSeg"><button data-m="qa" class="on">حكي وأسئلة</button><button data-m="wd">كلمة وكشف</button><button data-m="mc">تطابق (اختيار)</button></div>
-    <div class="group" style="margin-top:-6px">
-      <label class="rowin"><span>الاسم</span><input id="sN" maxlength="22" placeholder="مثال: السفر"></label>
-      <label class="rowin"><span>إيموجي</span><input id="sE" maxlength="2" value="✨"></label>
-      <textarea id="sQ" placeholder="الصق الأسئلة هون، سؤال بكل سطر."></textarea>
+    <header class="topbar"><div class="tt"><h1>الأقسام</h1><p id="secSub"></p></div><button class="gearbtn" id="secOrd" aria-label="ترتيب" data-ns>⇅</button><button class="gearbtn addb" id="secNew" aria-label="قسم جديد" data-ns><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></header>
+    <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4-4"/></svg><input id="secQ" placeholder="ابحث عن قسم" autocomplete="off" data-ns></label>
+    <div class="fchips" id="secF"></div>
+    <div class="sgrid" id="secGrid"></div>
+  </section>
+
+  <section class="screen" id="secEdit">
+    <header class="fch"><button class="chbtn" id="seBack" aria-label="رجوع" data-ns><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+      <input id="seEmo" class="seemo" maxlength="2" aria-label="إيموجي" data-ns><input id="seName" class="sename" maxlength="22" placeholder="اسم القسم" data-ns><button class="chbtn" id="seMore" aria-label="المزيد" data-ns>⋯</button></header>
+    <div class="seinfo">
+      <div class="seline"><span class="tg" id="seType"></span><span id="seCnt"></span><button type="button" class="vis" id="seVis" data-ns></button></div>
+      <div class="cols" id="seCols"></div>
     </div>
-    <div class="stack">
-      <button class="btn" id="bSave">حفظ القسم</button>
-      <button class="btn tint" id="bPrompt">انسخ طلب جاهز لـ Claude</button>
-      <p class="hint" id="typeHint">ما بدك تكتب الأسئلة؟ انسخ الطلب وابعته لـ Claude، وبعدين الصق الجواب هون.</p>
-    </div>
+    <div class="sqlist" id="seList"></div>
+    <div class="seadd"><input id="seAdd" placeholder="أضف سؤال…" autocomplete="off" data-ns><button class="btn" id="seAddB" data-ns aria-label="أضف">＋</button></div>
   </section>
 </div>
 
@@ -1153,6 +1220,24 @@ body.tabs .app{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
   <div class="emoslots" id="emoSlots"></div>
   <input id="emoIn" class="emoin" placeholder="أو اكتب سمايل من الكيبورد 😊" autocomplete="off" data-ns><div class="emopal" id="emoPal"></div>
   <div class="row2" style="margin-top:12px"><button class="btn tint" id="emoReset" data-ns>رجّع الافتراضي</button><button class="btn" id="emoDone" data-ns>تم</button></div></div>
+
+<div class="sheet" id="newSheet" role="dialog" aria-label="قسم جديد"><div class="grab"></div><h3>قسم جديد</h3>
+  <button type="button" class="ntype" data-m="qa"><i>💬</i><span><b>حكي وأسئلة</b>سؤال بيجاوب عليه الاتنين بحرية</span></button>
+  <button type="button" class="ntype" data-m="wd"><i>💭</i><span><b>كلمة وكشف</b>جواب بكلمة أو كلمتين، وبينكشفوا سوا</span></button>
+  <button type="button" class="ntype" data-m="mc"><i>🎯</i><span><b>تطابق (اختيار)</b>سؤال بـ 2 لـ 4 خيارات، وبنشوف مين بيشبه مين</span></button></div>
+
+<div class="sheet" id="seSheet" role="dialog" aria-label="خيارات القسم"><div class="grab"></div><h3 id="seSheetT">خيارات القسم</h3>
+  <button type="button" class="mrow2" id="mBulk"><i>📋</i><span>لصق عدة أسئلة</span></button>
+  <button type="button" class="mrow2" id="mPrompt"><i>✨</i><span>اطلب أسئلة من Claude بنفس أسلوبي</span></button>
+  <button type="button" class="mrow2" id="mCopy"><i>📄</i><span>نسخ كل الأسئلة</span></button>
+  <button type="button" class="mrow2" id="mDup"><i>🧬</i><span>تكرار القسم</span></button>
+  <button type="button" class="mrow2" id="mReset"><i>↩️</i><span>إرجاع الأسئلة الأصلية</span></button>
+  <button type="button" class="mrow2 danger" id="mDel"><i>🗑️</i><span>حذف القسم</span></button></div>
+
+<div class="sheet" id="bulkSheet" role="dialog" aria-label="لصق أسئلة"><div class="grab"></div><h3>لصق عدة أسئلة</h3>
+  <p class="hint" id="bulkHint" style="margin:0 2px 8px">سؤال بكل سطر.</p>
+  <textarea id="bulkT" class="ch" style="min-height:160px" placeholder="الصق هون…"></textarea>
+  <div class="row2" style="margin-top:10px"><button class="btn tint" id="bulkNo" data-ns>إلغاء</button><button class="btn" id="bulkGo" data-ns>أضف الكل</button></div></div>
 
 <div class="sheet" id="msgSheet" role="dialog" aria-label="رسائل جاهزة"><div class="grab"></div><h3 id="msgT">ابعت رسالة</h3><div id="msgBody"></div></div>
 
@@ -1595,7 +1680,14 @@ function animalSfx(av){
 }
 
 let custom=ls.get('qg_custom',[]);
-const allSecs=()=>BUILTIN.concat(custom);
+function allSecs(){
+  const bo=ls.get('qg_bo',{}),ord=ls.get('qg_sord',[]);
+  const base=BUILTIN.map(s=>{const o=bo[s.id];return Object.assign({},s,o||{},{built:1,qs:(o&&o.qs)||s.qs,edited:!!(o&&o.qs)})});
+  const all=base.concat(custom.map(s=>Object.assign({},s)));
+  const pos=id=>{const i=ord.indexOf(id);return i<0?1e6:i};
+  return all.map((s,i)=>({s:s,i:i})).sort((a,b)=>pos(a.s.id)-pos(b.s.id)||a.i-b.i).map(x=>x.s);
+}
+const visSecs=()=>allSecs().filter(s=>!s.hide&&s.qs.length>=3);
 const validAv=v=>(typeof v==='number'&&v>=0&&v<AV.length)||(typeof v==='string'&&v.length<70000&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+\/=]+$/.test(v));
 const avSrc=v=>typeof v==='number'?AV[v]:(validAv(v)?v:null);
 let myAv=ls.get('qg_av',null);
@@ -1653,7 +1745,7 @@ function send(m){if(conn&&conn.open)try{conn.send(m)}catch(e){}}
 function pubS(){
   const c=Object.assign({},S);
   if(!S.rev){c.pA=S.pA>=0?-2:-1;c.pB=S.pB>=0?-2:-1;c.wA=S.wA!=null?1:null;c.wB=S.wB!=null?1:null}
-  if(S.phase==='lobby')c.cat=allSecs().map(s=>({id:s.id,title:s.title,emoji:s.emoji,count:s.qs.length,type:typ(s)}));
+  if(S.phase==='lobby')c.cat=visSecs().map(s=>({id:s.id,title:s.title,emoji:s.emoji,count:s.qs.length,type:typ(s)}));
   return c;
 }
 function broadcast(){if(role==='host')saveSess();if(role==='host'&&!pend)send({t:'state',S:pubS(),host:myName(),hg:me.g})}
@@ -2109,7 +2201,7 @@ function renderLobby(){
   $('#lobTitle').textContent=host?'غرفتك':'الغرفة';
   $('#pickT').textContent=host?'اختار القسم':'الأقسام. دوس على قسم لتقترحه';
   if(host){$('#lnk').textContent=code?roomLink():'...';$('#codeBig').textContent=code||'····';$('#bStart').disabled=!(ok&&S.sec);$('#shuf').classList.toggle('on',shuffle)}
-  const catAll=host?allSecs().map(s=>({id:s.id,title:s.title,emoji:s.emoji,count:s.qs.length,type:typ(s)})):(S.cat||allSecs().map(s=>({id:s.id,title:s.title,emoji:s.emoji,count:s.qs.length,type:typ(s)})));
+  const catAll=host?visSecs().map(s=>({id:s.id,title:s.title,emoji:s.emoji,count:s.qs.length,type:typ(s)})):(S.cat||visSecs().map(s=>({id:s.id,title:s.title,emoji:s.emoji,count:s.qs.length,type:typ(s)})));
   const secs=catAll.filter(s=>s.type===lobTab);
   $('#grid').innerHTML=secs.map(s=>{
     const n=s.count,sel=S.sec&&S.sec.id===s.id,sug=S.sg&&S.sg.id===s.id;
@@ -3335,43 +3427,148 @@ function parseMc(t){
 }
 const TL={mc:'تطابق',wd:'كلمة وكشف'};
 function renderCar(){
-  $('#car').innerHTML=allSecs().map((s,i)=>`<button class="cc v${i%3}"><span class="e">${esc(s.emoji)}</span><b>${esc(s.title)}</b><small>${s.qs.length} سؤال${TL[typ(s)]?' · '+TL[typ(s)]:''}</small></button>`).join('');
+  $('#car').innerHTML=visSecs().map((s,i)=>`<button class="cc v${i%3}"><span class="e">${esc(s.emoji)}</span><b>${esc(s.title)}</b><small>${s.qs.length} سؤال${TL[typ(s)]?' · '+TL[typ(s)]:''}</small></button>`).join('');
   $$('#car .cc').forEach(b=>b.onclick=openManager);
 }
+/* ===== استوديو الأقسام ===== */
+const SCN=8;let secF='all',secOrdMode=false,ed=null,undoQ=null;
+const secOf=id=>allSecs().find(s=>s.id===id);
+function setOv(id,patch){const bo=ls.get('qg_bo',{});bo[id]=Object.assign({},bo[id],patch);ls.set('qg_bo',bo)}
+function saveCustom(){ls.set('qg_custom',custom)}
+function patchSec(id,patch){
+  const c=custom.find(x=>x.id===id);
+  if(c){Object.assign(c,patch);saveCustom()}else setOv(id,patch);
+}
+function saveOrder(ids){ls.set('qg_sord',ids)}
 function renderSecs(){
-  const b=BUILTIN.map(s=>`<div class="it"><span>${s.emoji}</span><div><b>${esc(s.title)}${TL[typ(s)]?'<em class="tag2" style="font-style:normal">'+TL[typ(s)]+'</em>':''}</b><small>${s.qs.length} سؤال، جاهز</small></div></div>`);
-  const c=custom.map((s,i)=>`<div class="it"><span>${esc(s.emoji)}</span><div><b>${esc(s.title)}${TL[typ(s)]?'<em class="tag2" style="font-style:normal">'+TL[typ(s)]+'</em>':''}</b><small>${s.qs.length} سؤال، قسمك</small></div><button class="x" data-i="${i}">حذف</button></div>`);
-  $('#secList').innerHTML=b.concat(c).join('');
-  $$('#secList .x').forEach(x=>x.onclick=()=>{
-    if(confirm('تحذف هالقسم؟')){custom.splice(+x.dataset.i,1);ls.set('qg_custom',custom);renderSecs();renderCar()}
+  const all=allSecs(),q=($('#secQ').value||'').trim();
+  const cnt={all:all.length,qa:0,wd:0,mc:0,hid:0};
+  all.forEach(s=>{cnt[typ(s)]++;if(s.hide)cnt.hid++});
+  $('#secSub').textContent=all.filter(s=>!s.hide).length+' قسم ظاهر · '+all.reduce((n,s)=>n+s.qs.length,0)+' سؤال';
+  const F=[['all','الكل'],['qa','حكي'],['wd','كلمة وكشف'],['mc','تطابق'],['hid','مخفي']];
+  $('#secF').innerHTML=F.filter(f=>f[0]==='all'||cnt[f[0]]).map(f=>`<button type="button" class="fc${secF===f[0]?' on':''}" data-f="${f[0]}">${f[1]} <i>${cnt[f[0]]}</i></button>`).join('');
+  $$('#secF .fc').forEach(b=>b.onclick=()=>{secF=b.dataset.f;renderSecs()});
+  let list=all;
+  if(secF==='hid')list=list.filter(s=>s.hide);else if(secF!=='all')list=list.filter(s=>typ(s)===secF);
+  if(q)list=list.filter(s=>s.title.includes(q));
+  $('#secGrid').classList.toggle('ord',secOrdMode);
+  $('#secOrd').classList.toggle('on',secOrdMode);
+  $('#secGrid').innerHTML=list.map((s,i)=>{
+    const col=(s.col!=null?s.col:(all.indexOf(s)%SCN))%SCN,n=s.qs.length;
+    return `<div class="scard sc${col}${s.hide?' hid':''}" data-id="${esc(s.id)}"><span class="e">${esc(s.emoji)}</span><b>${esc(s.title||'بدون اسم')}</b><small>${n} سؤال${n<3?' · مسودة':''}</small><em class="tg">${s.hide?'مخفي':(TL[typ(s)]||'حكي')}</em>${s.built&&!s.edited?'':'<u class="mine">✎</u>'}<div class="mv"><button type="button" data-d="-1" aria-label="قبل">▲</button><button type="button" data-d="1" aria-label="بعد">▼</button></div></div>`;
+  }).join('')+(secF==='all'&&!q?'<button type="button" class="scard add" id="secAddCard"><span class="e">＋</span><b>قسم جديد</b></button>':'');
+  $$('#secGrid .scard[data-id]').forEach(c=>c.onclick=e=>{
+    const mv=e.target.closest('.mv button');
+    if(mv){e.stopPropagation();moveSec(c.dataset.id,+mv.dataset.d);return}
+    if(!secOrdMode)openEditor(c.dataset.id);
   });
+  const ac=$('#secAddCard');if(ac)ac.onclick=()=>openSheet('newSheet');
+}
+function moveSec(id,d){
+  const ids=allSecs().map(s=>s.id),i=ids.indexOf(id),j=i+d;
+  if(i<0||j<0||j>=ids.length)return;
+  ids.splice(j,0,ids.splice(i,1)[0]);saveOrder(ids);renderSecs();vib(6);
 }
 function openManager(){managerOpen=true;renderSecs();show('sections')}
 function closeManager(){managerOpen=false;renderCar();if(role)render();else show('home')}
-function setNewType(m){
-  newType=m;$$('#typeSeg button').forEach(b=>b.classList.toggle('on',b.dataset.m===m));
-  $('#sQ').placeholder=m==='mc'?'سطر لكل سؤال بهالشكل:\nشو بتحب تشرب؟ | قهوة | شاي | عصير':(m==='wd'?'سطر لكل سؤال قصير جوابه كلمة. مثال:\nأكلة بتذكرك فيي':'الصق الأسئلة هون، سؤال بكل سطر.');
-  $('#typeHint').textContent=m==='wd'?'اكتب أسئلة قصيرة جوابها كلمة أو كلمتين. كل واحد بيكتب جوابه بسرية وبعدين بينكشفوا.':m==='mc'?'اكتب السؤال ثم الخيارات (من 2 إلى 4) بينها خط عمودي |':'ما بدك تكتب الأسئلة؟ انسخ الطلب وابعته لـ Claude، وبعدين الصق الجواب هون.';
+function newSection(m){
+  const c={id:'c'+Date.now(),type:m,title:'',emoji:m==='mc'?'🎯':(m==='wd'?'💭':'✨'),qs:[],col:custom.length%SCN};
+  custom.push(c);saveCustom();closeSheets();openEditor(c.id,true);
 }
-function saveSection(){
-  const title=$('#sN').value.trim(),emoji=($('#sE').value.trim()||'✨');
-  const qs=newType==='mc'?parseMc($('#sQ').value):parseQs($('#sQ').value);
-  if(!title){toast('اكتب اسم القسم');return}
-  if(qs.length<3){toast(newType==='mc'?'لازم 3 أسئلة على الأقل بالصيغة المطلوبة':'لازم 3 أسئلة على الأقل');return}
-  custom.push({id:'c'+Date.now(),type:newType,title:title,emoji:emoji,qs:qs});
-  ls.set('qg_custom',custom);
-  $('#sN').value='';$('#sQ').value='';$('#sE').value='✨';
-  renderSecs();renderCar();toast('انحفظ القسم: '+qs.length+' سؤال');
+const qText=(s,q)=>typ(s)==='mc'?(q.q+' | '+q.o.join(' | ')):q;
+function parseOne(s,t){
+  t=t.replace(/^\s*(?:[\d\u0660-\u0669]+\s*[\.\-\)\:\u060c\u066b]|[-\u2022*\u2013\u2014])\s*/,'').trim();
+  if(typ(s)==='mc'){const p=t.split('|').map(x=>x.trim()).filter(Boolean);return p.length>=3?{q:p[0],o:p.slice(1,5)}:null}
+  return t.length>2?t:null;
 }
-function copyPrompt(){
-  const n=$('#sN').value.trim()||'[اكتب الموضوع]';
-  const t=newType==='wd'
-   ?'اكتبلي 25 سؤال قصير جداً لقسم «'+n+'» للعبة بين شخصين، كل واحد بيجاوب بكلمة وحدة أو كلمتين بس (متل: أكلة بتذكرك فيي، لون بيشبهك). باللهجة الشامية البيضاء، سؤال بكل سطر، بدون ترقيم.'
-   :newType==='mc'
-   ?'اكتبلي 20 سؤال اختيار من متعدد لقسم «'+n+'» للعبة تطابق بين شخصين، كل واحد بيجاوب عن ذوقه. باللهجة الشامية البيضاء، أسئلة قصيرة، لكل سؤال 4 خيارات. الصيغة بكل سطر: السؤال | خيار | خيار | خيار | خيار. بدون ترقيم ولا رموز.'
-   :'اكتبلي 30 سؤال لقسم «'+n+'» بلعبة أسئلة بين شخصين. باللهجة الشامية البيضاء، أسئلة قصيرة وطبيعية متل ما بيسأل شخص حقيقي، فيها تنويع (اختيار بين شيئين، وأسئلة مفتوحة)، بدون ترقيم ولا رموز، وكل سؤال بسطر لوحدو.';
-  copyText(t).then(()=>toast('اننسخ الطلب. ابعته لـ Claude'));
+function openEditor(id,fresh){
+  ed={id:id};const s=secOf(id);if(!s)return;
+  $('#seEmo').value=s.emoji||'✨';$('#seName').value=s.title||'';
+  renderEditor();show('secEdit');
+  if(fresh)setTimeout(()=>$('#seName').focus(),350);
 }
+function renderEditor(){
+  const s=secOf(ed.id);if(!s)return;
+  const all=allSecs(),col=(s.col!=null?s.col:(all.indexOf(s)%SCN))%SCN;
+  $('#seType').textContent=TL[typ(s)]||'حكي وأسئلة';
+  $('#seCnt').textContent=s.qs.length+' سؤال'+(s.qs.length<3?' · لازم 3 على الأقل':'');
+  $('#seVis').textContent=s.hide?'🙈 مخفي من اللعب':'👁 ظاهر بالألعاب';$('#seVis').classList.toggle('off',!!s.hide);
+  $('#seCols').innerHTML=Array.from({length:SCN},(_,i)=>`<button type="button" class="cdot sc${i}${i===col?' on':''}" data-c="${i}" aria-label="لون ${i+1}"></button>`).join('');
+  $$('#seCols .cdot').forEach(b=>b.onclick=()=>{patchSec(ed.id,{col:+b.dataset.c});renderEditor()});
+  const mc=typ(s)==='mc';
+  $('#seAdd').placeholder=mc?'سؤال | خيار | خيار | خيار':'أضف سؤال…';
+  $('#seList').innerHTML=s.qs.length?s.qs.map((q,i)=>`<div class="sqr"><span class="n">${i+1}</span><textarea class="sqt" rows="1" data-i="${i}" spellcheck="false">${esc(qText(s,q))}</textarea><button type="button" class="x" data-i="${i}" aria-label="حذف">✕</button></div>`).join(''):'<div class="chempty">القسم فاضي.<br>اكتب أول سؤال تحت، أو الصق عدة أسئلة من ⋯</div>';
+  const grow=t=>{t.style.height='auto';t.style.height=t.scrollHeight+'px'};
+  $$('#seList .sqt').forEach(t=>{
+    grow(t);t.oninput=()=>grow(t);
+    t.onchange=()=>{
+      const cur=secOf(ed.id),qs=cur.qs.slice(),i=+t.dataset.i,v=parseOne(cur,t.value);
+      if(!v){toast(typ(cur)==='mc'?'الصيغة: سؤال | خيار | خيار | خيار':'السؤال قصير كتير');t.value=qText(cur,qs[i]);grow(t);return}
+      qs[i]=v;setQs(ed.id,qs);$('#seCnt').textContent=qs.length+' سؤال';
+    };
+  });
+  $$('#seList .x').forEach(b=>b.onclick=()=>delQ(+b.dataset.i));
+}
+function setQs(id,qs){patchSec(id,{qs:qs})}
+function delQ(i){
+  const s=secOf(ed.id),qs=s.qs.slice(),gone=qs.splice(i,1)[0];
+  setQs(ed.id,qs);undoQ={id:ed.id,i:i,q:gone};renderEditor();
+  const t=$('#toast');toast('انحذف السؤال. اضغط للتراجع');t.style.pointerEvents='auto';setTimeout(()=>{t.style.pointerEvents=''},2500);
+  t.onclick=()=>{if(undoQ){const c=secOf(undoQ.id);if(c){const q2=c.qs.slice();q2.splice(undoQ.i,0,undoQ.q);setQs(undoQ.id,q2);if(ed&&ed.id===undoQ.id)renderEditor()}undoQ=null}t.onclick=null;t.classList.remove('on')};
+}
+function addQs(lines){
+  const s=secOf(ed.id),qs=s.qs.slice(),seen=new Set(qs.map(q=>qText(s,q)));let n=0;
+  lines.forEach(l=>{const v=parseOne(s,l);if(!v)return;const k=qText(s,v);if(seen.has(k))return;seen.add(k);qs.push(v);n++});
+  if(!n){toast('ما انضاف شي. تأكد من الصيغة');return 0}
+  setQs(ed.id,qs);renderEditor();return n;
+}
+function closeEditor(){
+  const s=secOf(ed&&ed.id);
+  if(s&&!s.built&&!s.title.trim()&&!s.qs.length){custom=custom.filter(x=>x.id!==s.id);saveCustom()}
+  else if(s&&!s.built&&!s.title.trim())patchSec(s.id,{title:'قسم بدون اسم'});
+  ed=null;renderSecs();renderCar();show('sections');
+}
+function styleBase(s){
+  const ex=s.qs.slice().sort(()=>Math.random()-.5).slice(0,8).map(q=>'- '+qText(s,q)).join('\n');
+  const n=s.title||'قسم جديد',t=typ(s);
+  const fmt=t==='mc'?'\nالصيغة بكل سطر: السؤال | خيار | خيار | خيار | خيار (من 2 لـ 4 خيارات).':(t==='wd'?'\nأسئلة قصيرة جوابها كلمة أو كلمتين.':'');
+  return 'اكتبلي 25 سؤال جديد لقسم «'+n+'» بلعبة بين شخصين، بنفس أسلوبي تماماً: نفس الطول ونفس النبرة ونفس اللهجة ونفس نوع الأسئلة. هي أمثلة من أسئلتي:\n'+(ex||'(ما في أمثلة لسا، اكتب بلهجة شامية بيضاء طبيعية)')+'\n\nلا تكرر الأمثلة، وسؤال بكل سطر بدون ترقيم أو رموز.'+fmt;
+}
+$('#secNew').onclick=()=>openSheet('newSheet');
+$$('#newSheet .ntype').forEach(b=>b.onclick=()=>newSection(b.dataset.m));
+$('#secOrd').onclick=()=>{secOrdMode=!secOrdMode;renderSecs();if(secOrdMode)toast('استخدم ▲ ▼ لترتيب الأقسام')};
+$('#secQ').oninput=renderSecs;
+$('#seBack').onclick=closeEditor;
+$('#seEmo').oninput=e=>{const v=e.target.value.trim();if(v&&ed)patchSec(ed.id,{emoji:v})};
+$('#seName').oninput=e=>{if(ed)patchSec(ed.id,{title:e.target.value.trim()})};
+$('#seVis').onclick=()=>{const s=secOf(ed.id);patchSec(ed.id,{hide:!s.hide});renderEditor()};
+$('#seAddB').onclick=()=>{const i=$('#seAdd');if(i.value.trim()&&addQs([i.value])){i.value=''}i.focus()};
+$('#seAdd').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();$('#seAddB').click()}};
+$('#seMore').onclick=()=>{
+  const s=secOf(ed.id);$('#seSheetT').textContent=(s.emoji||'')+' '+(s.title||'القسم');
+  $('#mReset').style.display=(s.built&&s.edited)?'':'none';
+  $('#mDel').style.display=s.built?'none':'';
+  $('#mDel').querySelector('span').textContent='حذف القسم';
+  openSheet('seSheet');
+};
+$('#mBulk').onclick=()=>{const s=secOf(ed.id);$('#bulkHint').textContent=typ(s)==='mc'?'سطر لكل سؤال: السؤال | خيار | خيار | خيار':'سؤال بكل سطر. الترقيم بينشال لحاله.';$('#bulkT').value='';openSheet('bulkSheet');setTimeout(()=>$('#bulkT').focus(),350)};
+$('#bulkNo').onclick=()=>openSheet('seSheet');
+$('#bulkGo').onclick=()=>{const n=addQs($('#bulkT').value.split(/\r?\n/));if(n){closeSheets();toast('انضاف '+n+' سؤال')}};
+$('#mPrompt').onclick=()=>{copyText(styleBase(secOf(ed.id))).then(()=>{closeSheets();toast('اننسخ الطلب بأسلوب أسئلتك. ابعته لـ Claude والصق الجواب')})};
+$('#mCopy').onclick=()=>{const s=secOf(ed.id);copyText(s.qs.map(q=>qText(s,q)).join('\n')).then(()=>{closeSheets();toast('اننسخت الأسئلة')})};
+$('#mDup').onclick=()=>{
+  const s=secOf(ed.id),c={id:'c'+Date.now(),type:typ(s),title:(s.title||'قسم')+' (نسخة)',emoji:s.emoji,col:s.col,qs:JSON.parse(JSON.stringify(s.qs))};
+  custom.push(c);saveCustom();closeSheets();openEditor(c.id);toast('انعمل نسخة');
+};
+$('#mReset').onclick=()=>{
+  if(!confirm('ترجع الأسئلة الأصلية وتمسح تعديلاتك عالأسئلة؟'))return;
+  const bo=ls.get('qg_bo',{}),o=bo[ed.id]||{};delete o.qs;bo[ed.id]=o;ls.set('qg_bo',bo);closeSheets();renderEditor();toast('رجعت الأسئلة الأصلية');
+};
+$('#mDel').onclick=()=>{
+  const s=secOf(ed.id);if(!s||s.built)return;
+  if(!confirm('تحذف قسم «'+(s.title||'بدون اسم')+'» نهائياً؟'))return;
+  custom=custom.filter(x=>x.id!==s.id);saveCustom();closeSheets();ed=null;renderSecs();renderCar();show('sections');
+};
 function copyText(t){
   if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(t).catch(()=>fallbackCopy(t));
   fallbackCopy(t);return Promise.resolve();
@@ -3399,8 +3596,6 @@ $('#bCodeGo').onclick=()=>{
 $('#bAll').onclick=openManager;$('#bSec2').onclick=openManager;$('#bBack').onclick=closeManager;
 $('#bLeave').onclick=()=>{if(confirm('تطلع من الغرفة؟'))leaveNow()};
 $('#bLeave2').onclick=()=>{if(confirm('تطلع من الغرفة؟')){closeSheets();leaveNow()}};
-$('#bSave').onclick=saveSection;$('#bPrompt').onclick=copyPrompt;
-$$('#typeSeg button').forEach(b=>b.onclick=()=>setNewType(b.dataset.m));
 $('#sugYes').onclick=()=>sugAnswer(true);$('#sugNo').onclick=()=>sugAnswer(false);
 $('#bWd').onclick=submitWord;
 $('#wdIn').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();submitWord()}};
