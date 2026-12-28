@@ -129,56 +129,6 @@ button:active>.i-mic,button:active>.i-micoff{transform:scale(.8) translateY(2px)
 .mmlist .mmb.fwr{flex-direction:row;justify-content:flex-start}.mmlist .mmb.fwr .avc,.mmlist .mmb.fwr .ph{width:34px;height:34px;flex:none}
 .mminf{padding:12px 16px;display:flex;flex-direction:column;gap:8px;border-bottom:1px solid rgba(var(--fg),.07)}
 .mminf b{font-size:16px}.mminf div{display:flex;justify-content:space-between;gap:10px;font-size:14px}.mminf em{font-style:normal;opacity:.8}.mminf small{opacity:.7}
-
-/* ===== v20: شريط كتابة واتساب + مرفقات + إصلاح الكيبورد ===== */
-html,body{overflow-x:hidden}
-@supports (-webkit-touch-callout:none){input,textarea,select{font-size:16px!important}}
-html .toast{opacity:0;visibility:hidden;transform:translate(-50%,-170%);transition:transform .35s var(--spring),opacity .25s,visibility 0s .35s}
-html .toast.on{opacity:1;visibility:visible;transform:translate(-50%,0);transition:transform .35s var(--spring),opacity .2s,visibility 0s}
-body.fcon{overflow:hidden;position:fixed;inset:0;width:100%}
-body.fcon #fchat.on{position:fixed;top:var(--vvt,0px);left:0;right:0;height:var(--vvh,100dvh);max-width:520px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 6px) 14px calc(env(safe-area-inset-bottom) + 6px);background:var(--bg);z-index:40;display:flex;flex-direction:column;gap:6px}
-body.fcon.kbd #fchat.on{padding-bottom:6px}
-body.kbd .sheet.on{bottom:var(--kb,0px);max-height:calc(var(--vvh,100dvh) - 16px)}
-.chrow.wa{align-items:center;gap:8px;border-top:0;padding-top:4px}
-.chrow.wa .plus{width:42px;height:42px;flex:none;background:rgba(var(--fg),.1);border-radius:50%}
-.chrow.wa .fcin{flex:1;min-width:0;display:flex;align-items:center;background:rgba(0,0,0,.3);border-radius:26px;padding-inline-end:4px}
-.chrow.wa .fcin:focus-within{box-shadow:0 0 0 2px var(--rose)}
-.chrow.wa .fcin input{flex:1;background:none!important;box-shadow:none!important;height:44px;padding:0 16px}
-.chrow.wa .fcin .chbtn{width:38px;height:38px;flex:none;color:var(--l2)}
-.chrow.wa>.btn{width:46px;height:46px;background:var(--crimson);color:#fff}
-.attg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 8px;padding:12px 4px 6px}
-.att{display:flex;flex-direction:column;align-items:center;gap:8px;border:0;background:none;color:var(--ivory);font-family:inherit;font-size:12.5px;font-weight:700}
-.att span{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff}
-.att span .i{width:26px;height:26px}
-.att.c1 span{background:#3b82f6}.att.c2 span{background:#ec4899}.att.c3 span{background:#6366f1}.att.c4 span{background:#f59e0b}.att.c5 span{background:#ef4444}.att.c6 span{background:#10b981}.att.c7 span{background:#0ea5e9}
-#fmBox{display:flex;flex-direction:column;gap:10px;padding:4px 2px}
-#fmBox h3{margin:4px 0}
-.fmi{width:100%;height:46px;border-radius:14px;border:0;background:rgba(var(--fg),.1);color:var(--ivory);padding:0 14px;font-family:inherit;font-size:16px;outline:0}
-#pfO{display:flex;flex-direction:column;gap:8px}
-.dcb,.lcb,.ctc{display:flex;align-items:center;gap:10px;min-width:210px;border:0;background:rgba(0,0,0,.12);color:inherit;border-radius:12px;padding:10px;font-family:inherit;text-align:start}
-.dci,.lcm,.cti{width:40px;height:40px;border-radius:10px;background:var(--crimson);color:#fff;display:grid;place-items:center;flex:none}
-.dci .i,.lcm .i,.cti .i{width:22px;height:22px}
-.dcn{display:flex;flex-direction:column;min-width:0;flex:1}.dcn b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14.5px}.dcn small{opacity:.7;font-size:12px}
-.dcd .i{width:20px;height:20px;opacity:.7}
-.ctc button{border:0;border-radius:99px;background:var(--crimson);color:#fff;font:800 13px inherit;font-family:inherit;padding:7px 14px}
-.ctk{opacity:.7}
-.pl{display:flex;flex-direction:column;gap:6px;min-width:230px}.plq{font-size:15.5px}
-.plo{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:8px;border:2px solid transparent;border-radius:12px;background:rgba(0,0,0,.12);color:inherit;font-family:inherit;font-size:14.5px;padding:9px 12px;text-align:start}
-.plo i{position:absolute;inset-block:0;inset-inline-start:0;background:rgba(var(--cr-rgb),.28);transition:width .4s}
-.plo span,.plo em{position:relative}.plo em{font-style:normal;font-weight:800}
-.plo.on{border-color:var(--crimson)}
-.pl small,.evc small{opacity:.7;font-size:12px}
-.evc{display:flex;flex-direction:column;gap:6px;min-width:230px}
-.evh{display:flex;align-items:center;gap:8px}.evh .i{width:22px;height:22px;color:var(--crimson)}.evh b{font-size:15.5px}
-.evd{font-size:13px;opacity:.85}
-.evb{display:flex;gap:6px}.evb button{flex:1;border:2px solid transparent;border-radius:10px;background:rgba(0,0,0,.12);color:inherit;font:700 13.5px inherit;font-family:inherit;padding:8px}
-.evb button.on{border-color:var(--crimson)}
-.evi{border:0;background:none;color:inherit;font:700 12.5px inherit;font-family:inherit;opacity:.85;text-align:start;padding:2px 0}.evi .i{width:14px;height:14px}
-.crow .tk{width:15px;height:10px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-inline-end:4px;opacity:.7}
-.crow .tkw.rd .tk{stroke:#2aa3e8;opacity:1}.crow .tkw .i{width:11px;height:11px;margin-inline-end:4px}
-.crow.un .cin small{color:var(--ivory);font-weight:700}.crow.un .cmeta time{color:#2fd16f;font-weight:700}
-.pushc{display:flex;align-items:center;gap:12px;background:rgba(var(--fg),.07);border-radius:var(--r2);padding:12px 14px;margin-bottom:12px}
-.pushc .pt{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}.pushc b{font-size:15.5px}.pushc small{font-size:12.5px;color:var(--l2)}
 /* الألعاب السريعة */
 .arcgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 .arct{border:0;border-radius:var(--r2);padding:14px;display:flex;flex-direction:column;align-items:flex-start;gap:2px;color:#fff;font-family:inherit;text-align:start;background:linear-gradient(150deg,var(--p3),var(--p1));position:relative;overflow:hidden;transition:transform .15s}
@@ -1246,7 +1196,7 @@ body.tabs .app{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
 </head>
 <body>
 <canvas id="cf"></canvas>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.2 4h3.3l1.7 4.2-2.1 1.4a11 11 0 0 0 5.3 5.3l1.4-2.1 4.2 1.7v3.3a2 2 0 0 1-2.1 2A14 14 0 0 1 3.2 6.1 2 2 0 0 1 5.2 4z"/></symbol><symbol id="i-phoneoff" viewBox="0 0 24 24"><path d="M5.2 4h3.3l1.7 4.2-2.1 1.4a11 11 0 0 0 5.3 5.3l1.4-2.1 4.2 1.7v3.3a2 2 0 0 1-2.1 2A14 14 0 0 1 3.2 6.1 2 2 0 0 1 5.2 4z"/><path d="M3.5 3.5l17 17"/></symbol><symbol id="i-video" viewBox="0 0 24 24"><rect x="2.5" y="6" width="13" height="12" rx="3"/><path d="M15.5 10.5 21 7.5v9l-5.5-3"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></symbol><symbol id="i-micoff" viewBox="0 0 24 24"><path d="M9 8.5V6a3 3 0 0 1 5.9-.8M15 10v1a3 3 0 0 1-4.6 2.5"/><path d="M5.5 11a6.5 6.5 0 0 0 10.2 5.3M18.5 11c0 .8-.1 1.5-.4 2.2M12 17.5V21"/><path d="M4 4l16 16"/></symbol><symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></symbol><symbol id="i-camoff" viewBox="0 0 24 24"><path d="M9.5 8l1-2h5l1.5 2h3v10M4 8v11h13.5"/><path d="M10 11.2A3.4 3.4 0 0 1 14.8 14"/><path d="M4 4l16 16"/></symbol><symbol id="i-image" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="M4 17l5-5 4 4 2.5-2.5L20 17"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14M10 7V4.5h4V7M7 7l.8 12.5h8.4L17 7M10.5 11v5M13.5 11v5"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.5-3.2 3-5 6-5s5.5 1.8 6 5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M17 14.3c2.2.1 3.8 1.5 4.2 3.7"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-3.6A8 8 0 1 1 20 12z"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol><symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.5 7.5a2 2 0 0 1 2-2H10l2 2.5h6.5a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5v-2a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/></symbol><symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V4M8 7.5 12 4l4 3.5M6 12v6.5A1.5 1.5 0 0 0 7.5 20h9a1.5 1.5 0 0 0 1.5-1.5V12"/></symbol><symbol id="i-reply" viewBox="0 0 24 24"><path d="M10 6 4 11.5 10 17M4 11.5h9a7 7 0 0 1 7 7"/></symbol><symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16zM13.5 6.5l4 4"/></symbol><symbol id="i-exit" viewBox="0 0 24 24"><path d="M14 4.5h4A1.5 1.5 0 0 1 19.5 6v12a1.5 1.5 0 0 1-1.5 1.5h-4M10 8l-4 4 4 4M6 12h9"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7M6 9.5V19a1 1 0 0 0 1 1h3.5v-5h3v5H17a1 1 0 0 0 1-1V9.5"/></symbol><symbol id="i-game" viewBox="0 0 24 24"><path d="M7 8h10a4 4 0 0 1 4 4.2l-.5 3.3a2.4 2.4 0 0 1-4.3 1L15 15H9l-1.2 1.5a2.4 2.4 0 0 1-4.3-1L3 12.2A4 4 0 0 1 7 8z"/><path d="M8 10.5v3M6.5 12h3"/><path d="M15.5 11.4v.1M17.5 13v.1"/></symbol><symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13.5" r="7"/><path d="M12 13.5V9.5M9.5 3.5h5"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.5-4M4 4.5V8h3.5M4 13a8 8 0 0 0 14.5 4M20 19.5V16h-3.5"/></symbol><symbol id="i-sort" viewBox="0 0 24 24"><path d="M8 5v14M5 16l3 3 3-3M16 19V5M13 8l3-3 3 3"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol><symbol id="i-arrup" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol><symbol id="i-arrdn" viewBox="0 0 24 24"><path d="M17 7 7 17M15 17H7V9"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M8.5 5v14M15.5 5v14"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7.5V12l3 2"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/></symbol><symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="4"/><path d="M12 8V5M9 13v1.5M15 13v1.5M9.5 17h5"/><circle cx="12" cy="4" r="1"/></symbol><symbol id="i-dice" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M8.5 8.5v.1M15.5 8.5v.1M12 12v.1M8.5 15.5v.1M15.5 15.5v.1"/></symbol><symbol id="i-fwd" viewBox="0 0 24 24"><path d="M15 5l6 6-6 6M21 11H9a5 5 0 0 0-5 5v3"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8L12 3.5z"/></symbol><symbol id="i-clk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 1.5"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3v11H4zM12 16a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4z"/></symbol><symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6"/></symbol><symbol id="i-poll" viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></symbol><symbol id="i-event" viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></symbol><symbol id="i-idcard" viewBox="0 0 24 24"><path d="M4 5h16v14H4zM9 11.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM6 16c.5-1.8 1.7-2.5 3-2.5s2.5.7 3 2.5M14.5 9.5H18M14.5 12.5H17"/></symbol><symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.2 4h3.3l1.7 4.2-2.1 1.4a11 11 0 0 0 5.3 5.3l1.4-2.1 4.2 1.7v3.3a2 2 0 0 1-2.1 2A14 14 0 0 1 3.2 6.1 2 2 0 0 1 5.2 4z"/></symbol><symbol id="i-phoneoff" viewBox="0 0 24 24"><path d="M5.2 4h3.3l1.7 4.2-2.1 1.4a11 11 0 0 0 5.3 5.3l1.4-2.1 4.2 1.7v3.3a2 2 0 0 1-2.1 2A14 14 0 0 1 3.2 6.1 2 2 0 0 1 5.2 4z"/><path d="M3.5 3.5l17 17"/></symbol><symbol id="i-video" viewBox="0 0 24 24"><rect x="2.5" y="6" width="13" height="12" rx="3"/><path d="M15.5 10.5 21 7.5v9l-5.5-3"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></symbol><symbol id="i-micoff" viewBox="0 0 24 24"><path d="M9 8.5V6a3 3 0 0 1 5.9-.8M15 10v1a3 3 0 0 1-4.6 2.5"/><path d="M5.5 11a6.5 6.5 0 0 0 10.2 5.3M18.5 11c0 .8-.1 1.5-.4 2.2M12 17.5V21"/><path d="M4 4l16 16"/></symbol><symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></symbol><symbol id="i-camoff" viewBox="0 0 24 24"><path d="M9.5 8l1-2h5l1.5 2h3v10M4 8v11h13.5"/><path d="M10 11.2A3.4 3.4 0 0 1 14.8 14"/><path d="M4 4l16 16"/></symbol><symbol id="i-image" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="M4 17l5-5 4 4 2.5-2.5L20 17"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14M10 7V4.5h4V7M7 7l.8 12.5h8.4L17 7M10.5 11v5M13.5 11v5"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.5-3.2 3-5 6-5s5.5 1.8 6 5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M17 14.3c2.2.1 3.8 1.5 4.2 3.7"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-3.6A8 8 0 1 1 20 12z"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol><symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.5 7.5a2 2 0 0 1 2-2H10l2 2.5h6.5a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5v-2a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/></symbol><symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V4M8 7.5 12 4l4 3.5M6 12v6.5A1.5 1.5 0 0 0 7.5 20h9a1.5 1.5 0 0 0 1.5-1.5V12"/></symbol><symbol id="i-reply" viewBox="0 0 24 24"><path d="M10 6 4 11.5 10 17M4 11.5h9a7 7 0 0 1 7 7"/></symbol><symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16zM13.5 6.5l4 4"/></symbol><symbol id="i-exit" viewBox="0 0 24 24"><path d="M14 4.5h4A1.5 1.5 0 0 1 19.5 6v12a1.5 1.5 0 0 1-1.5 1.5h-4M10 8l-4 4 4 4M6 12h9"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7M6 9.5V19a1 1 0 0 0 1 1h3.5v-5h3v5H17a1 1 0 0 0 1-1V9.5"/></symbol><symbol id="i-game" viewBox="0 0 24 24"><path d="M7 8h10a4 4 0 0 1 4 4.2l-.5 3.3a2.4 2.4 0 0 1-4.3 1L15 15H9l-1.2 1.5a2.4 2.4 0 0 1-4.3-1L3 12.2A4 4 0 0 1 7 8z"/><path d="M8 10.5v3M6.5 12h3"/><path d="M15.5 11.4v.1M17.5 13v.1"/></symbol><symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13.5" r="7"/><path d="M12 13.5V9.5M9.5 3.5h5"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.5-4M4 4.5V8h3.5M4 13a8 8 0 0 0 14.5 4M20 19.5V16h-3.5"/></symbol><symbol id="i-sort" viewBox="0 0 24 24"><path d="M8 5v14M5 16l3 3 3-3M16 19V5M13 8l3-3 3 3"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol><symbol id="i-arrup" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol><symbol id="i-arrdn" viewBox="0 0 24 24"><path d="M17 7 7 17M15 17H7V9"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M8.5 5v14M15.5 5v14"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7.5V12l3 2"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/></symbol><symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="4"/><path d="M12 8V5M9 13v1.5M15 13v1.5M9.5 17h5"/><circle cx="12" cy="4" r="1"/></symbol><symbol id="i-dice" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M8.5 8.5v.1M15.5 8.5v.1M12 12v.1M8.5 15.5v.1M15.5 15.5v.1"/></symbol><symbol id="i-fwd" viewBox="0 0 24 24"><path d="M15 5l6 6-6 6M21 11H9a5 5 0 0 0-5 5v3"/></symbol><symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4zM13.5 6.5l4 4"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8L12 3.5z"/></symbol><symbol id="i-clk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 1.5"/></symbol></defs></svg>
 <div class="toast" id="toast"></div>
 <label id="hapL" aria-hidden="true" style="position:fixed;left:-200px;top:0;opacity:0;pointer-events:none"><input type="checkbox" switch tabindex="-1"></label>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -1347,7 +1297,6 @@ body.tabs .app{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
         <div class="pf"><small>اسمك</small><input id="nm" maxlength="14" placeholder="اكتب اسمك" autocomplete="off"></div>
         <div class="gchips"><button type="button" class="chip" data-g="m">ذكر</button><button type="button" class="chip" data-g="f">أنثى</button></div>
       </div>
-    <div class="pushc" id="pushCard"><div class="pt"><b>الإشعارات</b><small id="pushSt">فعّلها لتوصلك الرسائل والدعوات وإنت مسكّر التطبيق</small></div><button class="btn sm" id="pushBtn" data-ns>تفعيل</button></div>
     <div class="thm">
       <div class="thmh"><b>المظهر</b><div class="mseg" id="thModeSeg"><button type="button" data-m="dark">داكن</button><button type="button" data-m="light">فاتح</button><button type="button" data-m="auto">تلقائي</button></div></div>
       <div class="thgrid" id="thGrid"></div>
@@ -1367,9 +1316,9 @@ body.tabs .app{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
       <div class="cpill"><button class="chbtn" id="fcCall" aria-label="مكالمة صوتية" data-ns><svg class="i i-phone"><use href="#i-phone"/></svg></button><button class="chbtn" id="fcVid" aria-label="مكالمة فيديو" data-ns><svg class="i i-video"><use href="#i-video"/></svg></button></div><button class="chbtn" id="fcPlay" aria-label="ادعُ للعب" data-ns><svg class="i i-game"><use href="#i-game"/></svg></button></header>
     <div class="chlist" id="fcList"></div>
     <div class="fcq" id="fcQ" style="display:none"><span id="fcQt"></span><button class="chbtn sm" id="fcQx" data-ns aria-label="إلغاء الرد"><svg class="i i-close"><use href="#i-close"/></svg></button></div>
-    <div class="chrow wa" id="fcRow"><button class="chbtn plus" id="fcAttach" aria-label="مرفقات" data-ns><svg class="i i-plus"><use href="#i-plus"/></svg></button><div class="fcin"><input id="fcIn" maxlength="300" placeholder="اكتب رسالة…" autocomplete="off" enterkeyhint="send" data-ns><button class="chbtn" id="fcCam" aria-label="كاميرا" data-ns><svg class="i i-camera"><use href="#i-camera"/></svg></button></div><button class="btn" id="fcSend" data-ns aria-label="إرسال"><svg class="i i-mic"><use href="#i-mic"/></svg></button></div>
+    <div class="chrow" id="fcRow"><button class="chbtn" id="fcAttach" aria-label="صورة" data-ns><svg class="i i-image"><use href="#i-image"/></svg></button><input id="fcIn" maxlength="300" placeholder="اكتب رسالة…" autocomplete="off" enterkeyhint="send" data-ns><button class="btn" id="fcSend" data-ns aria-label="إرسال"><svg class="i i-mic"><use href="#i-mic"/></svg></button></div>
     <div class="chrow recbar" id="fcRec" style="display:none"><button class="chbtn" id="recX" data-ns aria-label="إلغاء"><svg class="i i-trash"><use href="#i-trash"/></svg></button><i class="rdot"></i><b id="recT">0:00</b><span class="rhint">عم نسجّل…</span><button class="btn" id="recGo" data-ns aria-label="إرسال"><svg class="i i-send"><use href="#i-send"/></svg></button></div>
-    <input type="file" id="fcFile" accept="image/*" hidden><input type="file" id="fcCamF" accept="image/*" capture="environment" hidden><input type="file" id="fcDoc" hidden>
+    <input type="file" id="fcFile" accept="image/*" hidden>
   </section>
 
   <section class="screen" id="lobby">
@@ -1558,8 +1507,6 @@ body.tabs .app{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
   <input id="emoIn" class="emoin" placeholder="أو اكتب سمايل من الكيبورد 😊" autocomplete="off" data-ns><div class="emopal" id="emoPal"></div>
   <div class="row2" style="margin-top:12px"><button class="btn tint" id="emoReset" data-ns>رجّع الافتراضي</button><button class="btn" id="emoDone" data-ns>تم</button></div></div>
 
-<div class="sheet" id="attSheet" role="dialog" aria-label="مرفقات"><div class="grab"></div><div class="attg" id="attG"></div></div>
-<div class="sheet" id="fmSheet" role="dialog" aria-label="إرسال"><div class="grab"></div><div id="fmBox"></div></div>
 <div class="sheet" id="gmSheet" role="dialog" aria-label="بدء اللعبة"><div class="grab"></div><h3 id="gmT">اللعبة</h3>
   <button type="button" class="gmopt" id="gmFr" data-ns><span class="gi"><svg class="i"><use href="#i-users"/></svg></span><span class="gt"><b>مع صديق</b><small>بتفتح غرفة وبتبعت الرمز، واللعبة بتبدأ أول ما ينضم</small></span></button>
   <div class="gmopt bot" id="gmBotBox"><span class="gi"><svg class="i"><use href="#i-bot"/></svg></span><span class="gt"><b>ضد البوت</b><small>على جهازك بدون إنترنت. اختار المستوى</small></span></div>
@@ -2114,7 +2061,6 @@ function show(id){
   document.body.classList.toggle('tabs',tabbed);
   $$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===(id==='sections'?'home':id)));
   if(typeof updStrip==='function')updStrip();
-  document.body.classList.toggle('fcon',id==='fchat');
   $('#bBack').style.display=role?'inline-block':'none';
   window.scrollTo(0,0);
 }
@@ -3219,7 +3165,7 @@ function openLink(fid,cb){
   c.on('close',()=>fin(null));
 }
 let rseq=0;
-function fsendD(fid,payload,cb,opt){
+function fsend(fid,payload,cb,opt){
   openLink(fid,c=>{
     if(!c){cb&&cb(false);return}
     const rid=Date.now().toString(36)+(rseq++);
@@ -3286,9 +3232,7 @@ const qop=(o,op)=>{(o.ops=o.ops||[]).push(Object.assign({n:newId(),ts:Date.now()
 function fcOp(id,op){const o=fcGet(id);qop(o,op);fcPut(id,o);fcFlush(id)}
 function fcRead(o){let ch=false;o.l.forEach(m=>{if(m.m===0&&!m.sys&&!m.rd){m.rd=1;qop(o,{op:'rc',i:m.i,s:2});ch=true}});return ch}
 let fcReply=null;
-const PLT=['poll','ev','loc','ct'];
-const PVL={img:'📷 صورة',aud:'🎤 رسالة صوتية',loc:'📍 موقع'};
-const prevOf=m=>m.sys?m.x:(m.del?'🚫 رسالة محذوفة':(m.ty==='doc'?'📄 '+((m.pl&&m.pl.fn)||'مستند'):m.ty==='poll'?'📊 '+((m.pl&&m.pl.q)||'استطلاع'):m.ty==='ev'?'📅 '+((m.pl&&m.pl.t)||'مناسبة'):m.ty==='ct'?'👤 جهة اتصال':PVL[m.ty]||m.x));
+const prevOf=m=>m.sys?m.x:(m.del?'🚫 رسالة محذوفة':(m.ty==='img'?'📷 صورة':(m.ty==='aud'?'🎤 رسالة صوتية':m.x)));
 function fcFlush(id){
   const f=fget(id);if(!f||f.st!=='ok'||fcBusy[id])return;
   const o=fcGet(id);
@@ -3297,10 +3241,10 @@ function fcFlush(id){
   const ops=(o.ops||[]).slice(0,40);
   if(!pend.length&&!rs.length&&!ops.length)return;
   const batch=[];let media=null;
-  for(const m of pend){if(m.k){if(batch.length)break;media=m;batch.push(m);break}batch.push(m);if(batch.length>=30)break}
+  for(const m of pend){if(m.ty){if(batch.length)break;media=m;batch.push(m);break}batch.push(m);if(batch.length>=30)break}
   fcBusy[id]=1;
   const go=b=>{
-    const ms=batch.map(m=>{const q={i:m.i,x:m.x,ts:m.t};if(m.fw)q.fw=1;if(m.ty){q.ty=m.ty;if(m.k){q.d=m.d||0;q.b=b}if(m.pl)q.pl=m.pl}if(m.q)q.q=m.q;return q});
+    const ms=batch.map(m=>{const q={i:m.i,x:m.x,ts:m.t};if(m.fw)q.fw=1;if(m.ty){q.ty=m.ty;q.d=m.d||0;q.b=b}if(m.q)q.q=m.q;return q});
     const rr=rs.slice(0,30).map(m=>({i:m.i,e:m.re.me||''}));
     fsend(id,{t:'f_msgs',ms:ms,rs:rr,ops:ops},ok=>{
       fcBusy[id]=0;if(!ok)return;
@@ -3343,15 +3287,10 @@ function fcGot(id,ms,rs,ops){
   ms.forEach(m=>{
     if(!m||typeof m.i!=='string'||m.i.length>20)return;
     const it={i:m.i,m:0,t:(typeof m.ts==='number'&&m.ts>1e12&&m.ts<=Date.now()+6e4)?m.ts:Date.now()};
-    if(m.ty==='img'||m.ty==='aud'||m.ty==='doc'){
+    if(m.ty==='img'||m.ty==='aud'){
       const b=String(m.b||'');
-      const okb=m.ty==='img'?(MEDIA_RE.test(b)&&/^data:image\//i.test(b)):m.ty==='aud'?(MEDIA_RE.test(b)&&/^data:audio\//i.test(b)):(/^data:[a-z0-9.+\/-]+(;[^,]*)?,/i.test(b)&&!/^data:(text\/html|image\/svg|application\/(xhtml|javascript))/i.test(b));
-      if(b.length>2000000||!okb)return;
-      it.ty=m.ty;it.k='m_'+m.i;it.x='';it.d=Math.min(600,Math.max(0,+m.d||0));
-      if(m.ty==='doc'){it.pl=cleanPl('doc',m.pl);if(!it.pl)return}
-      jobs.push(mPut(it.k,b));
-    }else if(PLT.includes(m.ty)){
-      const pl=cleanPl(m.ty,m.pl);if(!pl)return;it.ty=m.ty;it.pl=pl;it.x='';
+      if(b.length>2000000||!MEDIA_RE.test(b)||(m.ty==='img'&&!/^data:image\//i.test(b))||(m.ty==='aud'&&!/^data:audio\//i.test(b)))return;
+      it.ty=m.ty;it.k='m_'+m.i;it.x='';it.d=Math.min(600,Math.max(0,+m.d||0));jobs.push(mPut(it.k,b));
     }else{it.x=String(m.x||'').slice(0,300);if(!it.x)return}
     if(m.fw)it.fw=1;
     if(m.q&&typeof m.q.i==='string'&&m.q.i.length<=20)it.q={i:m.q.i,x:String(m.q.x||'').slice(0,70)};
@@ -3371,7 +3310,6 @@ function fcGot(id,ms,rs,ops){
       const ts=(typeof p.ts==='number'&&p.ts>1e12&&p.ts<=Date.now()+6e4)?p.ts:Date.now();
       if(p.op==='rc'&&t.m===1&&(p.s===1||p.s===2)){if((t.r||0)<p.s){t.r=p.s;och=true}if(!t.dt)t.dt=ts;if(p.s===2&&!t.rt)t.rt=ts}
       else if(p.op==='ed'&&t.m===0&&!t.ty&&!t.del&&typeof p.x==='string'){const x=p.x.replace(/\s+/g,' ').trim().slice(0,300);if(x&&x!==t.x){t.x=x;t.ed=1;och=true}}
-      else if(p.op==='pv'&&(t.ty==='poll'||t.ty==='ev')&&Number.isInteger(p.o)&&p.o>=-1&&p.o<6){t.v=t.v||{me:-1,th:-1};if(t.v.th!==p.o){t.v.th=p.o;och=true}}
       else if(p.op==='dl'&&t.m===0&&!t.del){if(t.k)mDel(t.k);t.del=1;t.x='';delete t.ty;delete t.k;delete t.q;och=true}
     });
     const seen=fcOpen===id&&$('#fchat').classList.contains('on')&&document.visibilityState==='visible';
@@ -3397,7 +3335,6 @@ function bubble(m){
   if(m.q)body+=`<div class="qt" data-qi="${esc(m.q.i)}">${esc(m.q.x)}</div>`;
   if(m.ty==='img')body+=`<img class="cimg" data-k="${m.k}" alt="صورة">`;
   else if(m.ty==='aud')body+=`<div class="aud" data-k="${m.k}" data-d="${m.d||0}"><button type="button" class="aplay" aria-label="تشغيل">${I('play')}</button><div class="abar"><i></i></div><span class="adur">${Math.floor((m.d||0)/60)}:${String((m.d||0)%60).padStart(2,'0')}</span></div>`;
-  else if(m.pl&&(m.ty==='doc'||PLT.includes(m.ty)))body+=plBody(m);
   else body+=`<span>${esc(m.x)}</span>`}
   const re=m.re&&!m.del?((m.re.th||'')+(m.re.me||'')):'';
   return `<div class="cb ${m.m?'m':'o'}${m.del?' dl':''}" data-i="${esc(m.i)}">${body}<time>${m.sr?'<b class="sr">'+I('star')+'</b>':''}${m.ed&&!m.del?'تم التعديل · ':''}${hhmm(m.t)}${ticks(m)}</time>${re?`<em class="rx">${re}</em>`:''}</div>`;
@@ -3483,8 +3420,7 @@ function mmAct(a){
 function mmFwd(fid){
   const m=mmFind(mmId);closeMM();if(!m||!fget(fid))return;
   const done=()=>toast('تمت إعادة التوجيه إلى '+(fget(fid).name||'صديقك'));
-  if(m.ty&&!m.k){fcPush(fid,{i:newId(),m:1,x:'',ty:m.ty,pl:m.pl,t:Date.now(),s:0,fw:1});done()}
-  else if(m.ty){mGet(m.k).then(b=>{if(!b)return toast('الملف مو متوفر');const i=newId(),k='m_'+i;mPut(k,b).then(()=>{fcPush(fid,{i:i,m:1,x:'',ty:m.ty,k:k,d:m.d||0,pl:m.pl,t:Date.now(),s:0,fw:1});done()})})}
+  if(m.ty){mGet(m.k).then(b=>{if(!b)return toast('الملف مو متوفر');const i=newId(),k='m_'+i;mPut(k,b).then(()=>{fcPush(fid,{i:i,m:1,x:'',ty:m.ty,k:k,d:m.d||0,t:Date.now(),s:0,fw:1});done()})})}
   else{fcPush(fid,{i:newId(),m:1,x:m.x,t:Date.now(),s:0,fw:1});done()}
 }
 function reactTo(i,e){
@@ -3715,8 +3651,8 @@ function renderChats(){
   }
   box.innerHTML=list.map(f=>{
     const on=isOn(f.id),o=fcGet(f.id),lm=lastMsg(o);
-    const prev=lm?prevOf(lm):(on?'متصل الآن':'غير متصل'),tkp=(lm&&lm.m===1&&!lm.sys&&!lm.del)?ticks(lm):'';
-    return `<div class="crow${o.u?' un':''}" data-id="${f.id}"><div class="cav${on?' on':''}">${avHTML(f.av)}</div><div class="cin"><b>${esc(f.name||('صديق '+f.id))}</b><small>${tkp}${esc(prev.length>42?prev.slice(0,42)+'…':prev)}</small></div><div class="cmeta"><time>${lm?hhmm(lm.t):''}</time>${o.u?`<i class="ub">${o.u>9?'9+':o.u}</i>`:''}</div></div>`}).join('');
+    const prev=lm?((lm.m===1?'أنت: ':'')+prevOf(lm)):(on?'متصل الآن':'غير متصل');
+    return `<div class="crow" data-id="${f.id}"><div class="cav${on?' on':''}">${avHTML(f.av)}</div><div class="cin"><b>${esc(f.name||('صديق '+f.id))}</b><small>${esc(prev.length>42?prev.slice(0,42)+'…':prev)}</small></div><div class="cmeta"><time>${lm?hhmm(lm.t):''}</time>${o.u?`<i class="ub">${o.u>9?'9+':o.u}</i>`:''}</div></div>`}).join('');
   $$('#chList .crow').forEach(r=>r.onclick=()=>openFc(r.dataset.id));
 }
 /* ---------- مكالمات الأصدقاء + السجل ---------- */
@@ -3768,6 +3704,7 @@ $('#fcIn').oninput=()=>{updSendIcon();const id=fcOpen,n=Date.now();if(id&&isOn(i
 $('#fcIn').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();fcSend()}};
 $('#recX').onclick=()=>recStop(false);
 $('#recGo').onclick=()=>recStop(true);
+$('#fcAttach').onclick=()=>$('#fcFile').click();
 $('#fcFile').onchange=e=>{
   const f=e.target.files&&e.target.files[0];e.target.value='';
   if(!f||!/^image\//.test(f.type))return;
@@ -3840,214 +3777,6 @@ startPresence();updFrBadge();
   w.classList.add('on');
   $('#wGo').onclick=()=>{ls.set('qg_welcome',true);w.classList.remove('on');goTab('me');toast('اكتب اسمك واختار شخصيتك')};
 })();
-/* ===== مرفقات المحادثة (واتساب) + ضبط الكيبورد ===== */
-function cleanPl(ty,p){
-  if(!p||typeof p!=='object')return null;
-  const S=(v,n)=>String(v==null?'':v).replace(/\s+/g,' ').trim().slice(0,n);
-  if(ty==='poll'){const q=S(p.q,100),o=(Array.isArray(p.o)?p.o:[]).slice(0,6).map(x=>S(x,40)).filter(Boolean);return q&&o.length>=2?{q:q,o:o}:null}
-  if(ty==='ev'){const t=S(p.t,60),w=+p.w;return t&&w>1e12&&w<4e12?{t:t,w:w,p:S(p.p,60)}:null}
-  if(ty==='loc'){const la=+p.la,lo=+p.lo;return (la>=-90&&la<=90&&lo>=-180&&lo<=180)?{la:Math.round(la*1e5)/1e5,lo:Math.round(lo*1e5)/1e5}:null}
-  if(ty==='ct'){const f=S(p.f,6).toUpperCase();return /^[A-Z0-9]{6}$/.test(f)?{f:f,n:S(p.n,14)}:null}
-  if(ty==='doc')return {fn:S(p.fn,60)||'ملف',sz:Math.max(0,Math.min(3e6,+p.sz||0))};
-  return null;
-}
-const fmtSz=n=>n>=1048576?(n/1048576).toFixed(1)+' MB':Math.max(1,Math.round(n/1024))+' KB';
-function plBody(m){
-  const p=m.pl||{},v=m.v||{me:-1,th:-1};
-  if(m.ty==='doc')return `<div class="dcb" data-k="${esc(m.k)}" data-fn="${esc(p.fn)}"><span class="dci">${I('doc')}</span><span class="dcn"><b>${esc(p.fn)}</b><small>${fmtSz(p.sz)}</small></span><span class="dcd">${I('dl')}</span></div>`;
-  if(m.ty==='poll'){
-    const c=p.o.map((_,i)=>(v.me===i?1:0)+(v.th===i?1:0)),tot=c.reduce((a,b)=>a+b,0);
-    return `<div class="pl"><b class="plq">📊 ${esc(p.q)}</b>${p.o.map((o,i)=>`<button type="button" class="plo${v.me===i?' on':''}" data-pv="${i}"><i style="width:${tot?c[i]/tot*100:0}%"></i><span>${esc(o)}</span><em>${c[i]||''}</em></button>`).join('')}<small>${tot} صوت</small></div>`}
-  if(m.ty==='ev'){
-    const go=(v.me===1?1:0)+(v.th===1?1:0),d=new Date(p.w);
-    let ds='';try{ds=d.toLocaleString('ar',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}catch(e){ds=d.toLocaleString()}
-    return `<div class="evc"><div class="evh">${I('event')}<b>${esc(p.t)}</b></div><div class="evd">${esc(ds)}</div>${p.p?`<div class="evd">📍 ${esc(p.p)}</div>`:''}<div class="evb"><button type="button" data-rv="1" class="${v.me===1?'on':''}">بحضر ✓</button><button type="button" data-rv="2" class="${v.me===2?'on':''}">ما بقدر</button></div><small>${go} حاضرين</small><button type="button" class="evi" data-ics="${esc(m.i)}">${I('download')} أضف للتقويم</button></div>`}
-  if(m.ty==='loc')return `<button type="button" class="lcb" data-ll="${p.la},${p.lo}"><span class="lcm">${I('pin')}</span><span class="dcn"><b>موقع</b><small>اضغط للفتح بالخرائط</small></span></button>`;
-  if(m.ty==='ct'){
-    const known=!!fget(p.f),mine=p.f===myFid();
-    return `<div class="ctc"><span class="cti">${I('idcard')}</span><span class="dcn"><b>${esc(p.n||'صديق')}</b><small>رمز: ${esc(p.f)}</small></span>${(m.m===0&&!mine)?(known?'<small class="ctk">صديقك</small>':`<button type="button" data-addf="${esc(p.f)}">أضف</button>`):''}</div>`}
-  return '';
-}
-function fcSendPl(ty,pl){const id=fcOpen;if(!id||!pl)return;const m={i:newId(),m:1,x:'',ty:ty,pl:pl,t:Date.now(),s:0};const q=qOf();if(q)m.q=q;fcPush(id,m)}
-function fcSendDoc(u,pl){
-  const id=fcOpen;if(!id)return;const i=newId(),k='m_'+i;
-  mPut(k,u).then(()=>{const m={i:i,m:1,x:'',ty:'doc',k:k,pl:pl,t:Date.now(),s:0};const q=qOf();if(q)m.q=q;fcPush(id,m)});
-}
-function castVote(i,o){
-  const id=fcOpen,c=fcGet(id),m=c.l.find(x=>x.i===i);if(!m)return;
-  m.v=m.v||{me:-1,th:-1};m.v.me=(m.v.me===o)?-1:o;const val=m.v.me;
-  fcPut(id,c);renderFc();fcOp(id,{op:'pv',i:i,o:val});sfx('pop');vib(10);
-}
-function dlBlob(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
-function dlDoc(t){mGet(t.dataset.k).then(src=>{if(!src)return toast('الملف مو متوفر');fetch(src).then(r=>r.blob()).then(b=>dlBlob(b,t.dataset.fn||'file')).catch(()=>toast('تعذّر فتح الملف'))})}
-function dlIcs(i){
-  const m=fcGet(fcOpen).l.find(x=>x.i===i);if(!m||!m.pl)return;
-  const z=t=>new Date(t).toISOString().replace(/[-:]/g,'').split('.')[0]+'Z',e=s=>String(s).replace(/[\\;,]/g,'\\$&');
-  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Sahra//AR','BEGIN:VEVENT','UID:'+m.i+'@sahra','DTSTAMP:'+z(Date.now()),'DTSTART:'+z(m.pl.w),'DTEND:'+z(m.pl.w+36e5),'SUMMARY:'+e(m.pl.t),m.pl.p?'LOCATION:'+e(m.pl.p):'','END:VEVENT','END:VCALENDAR'].filter(Boolean).join('\r\n');
-  dlBlob(new Blob([ics],{type:'text/calendar'}),'event.ics');
-}
-/* ورقة المرفقات */
-const ATT=[['img','الصور','image','c1'],['cam','الكاميرا','camera','c2'],['doc','مستند','doc','c3'],['poll','استطلاع رأي','poll','c4'],['ev','مناسبة','event','c5'],['loc','الموقع','pin','c6'],['ct','جهة اتصال','idcard','c7']];
-$('#attG').innerHTML=ATT.map(a=>`<button type="button" class="att ${a[3]}" data-att="${a[0]}" data-ns><span>${I(a[2])}</span><b>${a[1]}</b></button>`).join('');
-$('#fcAttach').onclick=()=>{if(fcOpen)openSheet('attSheet')};
-$('#fcCam').onclick=()=>{if(fcOpen)$('#fcCamF').click()};
-const imgPick=e=>{const f=e.target.files&&e.target.files[0];e.target.value='';if(!f||!/^image\//.test(f.type))return;shrinkImg(f).then(u=>fcSendMedia('img',u,0)).catch(()=>toast('تعذّر قراءة الصورة'))};
-$('#fcFile').onchange=imgPick;$('#fcCamF').onchange=imgPick;
-$('#fcDoc').onchange=e=>{
-  const f=e.target.files&&e.target.files[0];e.target.value='';if(!f)return;
-  if(f.size>1400000)return toast('الملف كبير. الحد الأقصى 1.4 MB');
-  const fr=new FileReader();fr.onload=()=>{const u=String(fr.result);if(u.length>1990000)return toast('الملف كبير');fcSendDoc(u,{fn:f.name.slice(0,60),sz:f.size})};fr.readAsDataURL(f);
-};
-function openForm(t){
-  const box=$('#fmBox');
-  if(t==='poll'){
-    box.innerHTML='<h3>استطلاع رأي</h3><input class="fmi" id="pfQ" maxlength="100" placeholder="السؤال" autocomplete="off"><div id="pfO"><input class="fmi pfo" maxlength="40" placeholder="خيار 1"><input class="fmi pfo" maxlength="40" placeholder="خيار 2"></div><button type="button" class="btn tint sm" id="pfAdd" data-ns>＋ خيار</button><button type="button" class="btn" id="pfGo" data-ns>إرسال</button>';
-  }else if(t==='ev'){
-    const d=new Date(Date.now()+864e5);d.setHours(20,0,0,0);const v=new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,16);
-    box.innerHTML='<h3>مناسبة</h3><input class="fmi" id="evT" maxlength="60" placeholder="اسم المناسبة" autocomplete="off"><input class="fmi" id="evW" type="datetime-local" value="'+v+'"><input class="fmi" id="evP" maxlength="60" placeholder="المكان (اختياري)" autocomplete="off"><button type="button" class="btn" id="evGo" data-ns>إرسال</button>';
-  }else if(t==='ct'){
-    const fl=friends.filter(f=>f.st==='ok'&&f.id!==fcOpen);
-    box.innerHTML='<h3>جهة اتصال</h3><button type="button" class="mmb fwr" data-ct="'+myFid()+'" data-n="'+esc(myName())+'">'+avHTML(me.av)+'<span>رمزي أنا</span></button>'+fl.map(f=>`<button type="button" class="mmb fwr" data-ct="${esc(f.id)}" data-n="${esc(f.name||'')}">${avHTML(f.av)}<span>${esc(f.name||('صديق '+f.id))}</span></button>`).join('');
-  }
-  openSheet('fmSheet');
-}
-document.addEventListener('click',e=>{
-  const T=e.target.closest?e.target.closest.bind(e.target):null;if(!T)return;
-  let t=T('#attG [data-att]');
-  if(t){const a=t.dataset.att;closeSheets();
-    if(a==='img')$('#fcFile').click();else if(a==='cam')$('#fcCamF').click();else if(a==='doc')$('#fcDoc').click();
-    else if(a==='loc'){if(!navigator.geolocation)return toast('المتصفح ما بيدعم الموقع');toast('عم نجيب موقعك…');navigator.geolocation.getCurrentPosition(pos=>fcSendPl('loc',{la:pos.coords.latitude,lo:pos.coords.longitude}),()=>toast('ما قدرنا نجيب موقعك. فعّل صلاحية الموقع'),{timeout:12000,maximumAge:60000})}
-    else setTimeout(()=>openForm(a),120);
-    return}
-  if(T('#pfAdd')){const o=$('#pfO');if(o.children.length<6){const i=document.createElement('input');i.className='fmi pfo';i.maxLength=40;i.placeholder='خيار '+(o.children.length+1);o.appendChild(i);i.focus()}return}
-  if(T('#pfGo')){const q=$('#pfQ').value,o=[...$$('#pfO .pfo')].map(x=>x.value);const pl=cleanPl('poll',{q:q,o:o});if(!pl)return toast('اكتب السؤال وخيارين على الأقل');closeSheets();fcSendPl('poll',pl);return}
-  if(T('#evGo')){const w=new Date($('#evW').value).getTime(),pl=cleanPl('ev',{t:$('#evT').value,w:w,p:$('#evP').value});if(!pl)return toast('اكتب اسم المناسبة وحدد الوقت');closeSheets();fcSendPl('ev',pl);return}
-  t=T('#fmBox [data-ct]');if(t){const pl=cleanPl('ct',{f:t.dataset.ct,n:t.dataset.n});closeSheets();if(pl)fcSendPl('ct',pl);return}
-});
-$('#fcList').addEventListener('click',e=>{
-  const t=e.target.closest('[data-pv],[data-rv],[data-ll],[data-addf],[data-ics],.dcb');if(!t)return;
-  const b=t.closest('.cb');if(!b)return;const i=b.dataset.i;
-  if(t.dataset.pv!==undefined)castVote(i,+t.dataset.pv);
-  else if(t.dataset.rv!==undefined)castVote(i,+t.dataset.rv);
-  else if(t.dataset.ll)window.open('https://maps.google.com/?q='+encodeURIComponent(t.dataset.ll),'_blank');
-  else if(t.dataset.addf){$('#frIn').value=t.dataset.addf;addFriend();renderFc()}
-  else if(t.dataset.ics)dlIcs(i);
-  else if(t.classList.contains('dcb'))dlDoc(t);
-});
-/* ضبط ارتفاع الكيبورد (iOS) */
-(function(){
-  const vv=window.visualViewport,r=document.documentElement.style;
-  const f=()=>{
-    const h=vv?vv.height:innerHeight,t=vv?vv.offsetTop:0,kb=vv?Math.max(0,innerHeight-vv.height-vv.offsetTop):0;
-    r.setProperty('--vvh',h+'px');r.setProperty('--vvt',t+'px');r.setProperty('--kb',kb+'px');
-    document.body.classList.toggle('kbd',kb>80);
-    if(document.body.classList.contains('fcon')){if(window.scrollY)window.scrollTo(0,0);const l=$('#fcList');if(l&&kb>80)l.scrollTop=l.scrollHeight}
-  };
-  if(vv){vv.addEventListener('resize',f);vv.addEventListener('scroll',f)}
-  addEventListener('resize',f);f();
-})();
-/* ===== Firebase: صندوق بريد (Firestore) + إشعارات (FCM) ===== */
-const FBC={apiKey:"AIzaSyCEkLGJFRCylm3NilGCGMVnUdSNxO7sbRo",authDomain:"sahra-push.firebaseapp.com",projectId:"sahra-push",storageBucket:"sahra-push.firebasestorage.app",messagingSenderId:"33040530712",appId:"1:33040530712:web:3ed19059f6d121fbd5326d"};
-const VAPID='BJjifY-TKUXPu_GFOtemfWQluiCO4qlTNa5ouzVdzfucnPG2QTv29pnQezFs-Au9RJoJcg1prV0-hRp1IMRXIl8';
-const PUSH_URL='';/* رابط Cloudflare Worker: بعد النشر */
-const FBV='10.12.2';
-let fbDb=null,fbAuth=null,fbMsg=null,fbReady=false,fbP=null,mbUnsub=null;
-const loadScript=u=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=u;s.onload=res;s.onerror=rej;document.head.appendChild(s)});
-const myCk=()=>{let k='';try{k=localStorage.getItem('qg_ck')||''}catch(e){}if(!k){k=Array.from(crypto.getRandomValues(new Uint8Array(12)),x=>x.toString(36).padStart(2,'0')).join('');try{localStorage.setItem('qg_ck',k)}catch(e){}}return k};
-function fbInit(){
-  if(fbP)return fbP;
-  fbP=(async()=>{
-    const b='https://www.gstatic.com/firebasejs/'+FBV+'/firebase-';
-    await loadScript(b+'app-compat.js');
-    await Promise.all([loadScript(b+'auth-compat.js'),loadScript(b+'firestore-compat.js'),loadScript(b+'messaging-compat.js').catch(()=>{})]);
-    firebase.initializeApp(FBC);fbAuth=firebase.auth();fbDb=firebase.firestore();
-    try{fbDb.settings({experimentalAutoDetectLongPolling:true,merge:true})}catch(e){}
-    try{if(firebase.messaging&&await firebase.messaging.isSupported())fbMsg=firebase.messaging()}catch(e){}
-    await fbAuth.signInAnonymously();
-    await fbDb.collection('users').doc(myFid()).set({uid:fbAuth.currentUser.uid,ck:myCk(),ts:Date.now()},{merge:true});
-    fbReady=true;mbListen();fbToken();updPushUI();
-  })().catch(()=>{fbP=null;fbReady=false});
-  return fbP;
-}
-async function fbToken(){
-  try{
-    if(!fbReady||!fbMsg||!('Notification' in window)||Notification.permission!=='granted')return false;
-    const reg=await navigator.serviceWorker.ready;
-    const tk=await fbMsg.getToken({vapidKey:VAPID,serviceWorkerRegistration:reg});
-    if(!tk)return false;
-    await fbDb.collection('users').doc(myFid()).set({uid:fbAuth.currentUser.uid,ck:myCk(),token:tk,ts:Date.now()},{merge:true});
-    return true;
-  }catch(e){return false}
-}
-/* إرسال */
-const MBT=/^f_(req|acc|dec|del|msgs|inv)$/;
-const mbNt={};
-function mbNotify(to,payload){
-  if(!PUSH_URL||!fbReady)return;
-  const t=payload.t,k=t==='f_msgs'?((payload.ms&&payload.ms.length)?'msg':null):t==='f_inv'?'inv':(t==='f_req'||t==='f_acc')?'req':null;
-  if(!k)return;const key=to+k,n=Date.now();if(n-(mbNt[key]||0)<15000)return;mbNt[key]=n;
-  fbAuth.currentUser.getIdToken().then(tok=>fetch(PUSH_URL,{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+tok},body:JSON.stringify({to:to,from:myFid(),k:k,n:myName()})})).catch(()=>{});
-}
-async function mbPut(to,payload){
-  await fbInit();if(!fbReady)throw 0;
-  const p=Object.assign({fid:myFid(),name:myName(),g:me.g},payload);delete p.av;delete p.rid;
-  const d=JSON.stringify(p);if(d.length>880000)throw 0;
-  await fbDb.collection('box').doc(to).collection('m').add({from:myFid(),d:d,ts:Date.now()});
-  mbNotify(to,payload);return true;
-}
-function fsend(fid,payload,cb,opt){
-  const can=MBT.test(payload.t)&&navigator.onLine&&JSON.stringify(payload).length<860000;
-  const viaMb=()=>mbPut(fid,payload).then(()=>cb&&cb(true),()=>fsendD(fid,payload,cb,opt));
-  if(can&&!isOn(fid)){viaMb();return}
-  fsendD(fid,payload,ok=>{
-    if(ok||!can){cb&&cb(ok);return}
-    mbPut(fid,payload).then(()=>cb&&cb(true),()=>cb&&cb(false));
-  },opt);
-}
-/* استقبال */
-function mbListen(){
-  if(mbUnsub)try{mbUnsub()}catch(e){}
-  mbUnsub=fbDb.collection('box').doc(myFid()).collection('m').orderBy('ts').limit(50).onSnapshot(snap=>{
-    snap.docChanges().forEach(ch=>{
-      if(ch.type!=='added')return;
-      try{mbHandle(ch.doc.data())}catch(e){}
-      ch.doc.ref.delete().catch(()=>{});
-    });
-  },()=>{});
-}
-function mbHandle(d){
-  const from=String(d.from||'');if(!/^[A-Z0-9]{6}$/.test(from)||from===myFid())return;
-  let m;try{m=JSON.parse(d.d)}catch(e){return}
-  if(!m||typeof m.t!=='string'||!MBT.test(m.t))return;
-  if(m.t==='f_inv'&&Date.now()-(+d.ts||0)>6e5)return;
-  m.fid=from;
-  onF({peer:FP+from,open:true,send(){}},m);
-}
-/* واجهة التفعيل */
-function updPushUI(){
-  const st=$('#pushSt'),bt=$('#pushBtn');if(!st||!bt)return;
-  if(!('Notification' in window)||!('serviceWorker' in navigator)){st.textContent='على الآيفون: ثبّت التطبيق على الشاشة الرئيسية أول، وبعدها فعّل الإشعارات من هون';bt.style.display='none';return}
-  const p=Notification.permission;
-  if(p==='denied'){st.textContent='الإشعارات محظورة. فعّلها من إعدادات الجهاز للتطبيق';bt.style.display='none'}
-  else if(p==='granted'){st.textContent=fbReady?'مفعّلة ✓ بتوصلك الرسائل والدعوات وإنت مسكّر التطبيق':'مفعّلة. عم نجهّز الاتصال…';bt.style.display='none'}
-  else{st.textContent='فعّلها لتوصلك الرسائل والدعوات وإنت مسكّر التطبيق';bt.style.display=''}
-}
-$('#pushBtn').onclick=()=>{
-  if(!('Notification' in window))return updPushUI();
-  Notification.requestPermission().then(p=>{
-    if(p!=='granted')return updPushUI();
-    fbInit().then(()=>fbToken()).then(ok=>{toast(ok?'تفعّلت الإشعارات ✓':'تعذّر تفعيل الإشعارات. جرّب مرة تانية');updPushUI()});
-  });
-};
-if(navigator.serviceWorker)navigator.serviceWorker.addEventListener('message',e=>{
-  const m=e.data;if(!m||m.t!=='open')return;
-  if(m.k==='req')goTab('friends');else if(m.fid&&fget(m.fid)&&fget(m.fid).st==='ok')openFc(m.fid);
-});
-{const h=location.hash.match(/[#&]n=([A-Z0-9]{6})/);if(h)setTimeout(()=>{try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}if(fget(h[1])&&fget(h[1]).st==='ok')openFc(h[1])},1500)}
-setTimeout(fbInit,1500);
-setInterval(()=>{if(!fbReady&&navigator.onLine)fbInit()},60000);
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&!fbReady&&navigator.onLine)fbInit()});
-updPushUI();
 /* ===== الألعاب السريعة: الأساس + بوت + حجرة ورقة مقص + XO + لو خيروك ===== */
 let arcOn=false,AG=null,arcTmr=[],ARC_WANT=null,gmG='';
 const GAMES=[
